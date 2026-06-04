@@ -1,6 +1,6 @@
 # Google Recommendations Dashboard
 
-## **Looker dashboard template is not longer available**
+## **Looker dashboard template is no longer available**
 
 This Terraform configuration file deploys a set of resources in Google Cloud Platform (GCP) to set up the recommendations dashboard.
 
